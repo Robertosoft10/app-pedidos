@@ -1,0 +1,135 @@
+#icon-index{
+	font-size: 50pt;
+	color: #aa200b;
+}
+#logo1-index, #logo2-index{
+	font-size: 20pt;
+}
+#logo1-index{
+	color: #aa200b;
+}
+ #logo2-index{
+	color: #801808;
+}
+#barra-login{
+	 background-color: #ffffff; 
+	/*color: #ffffff;*/
+	font-size: 15pt;
+}
+#btn-login{
+	font-size: 12pt;
+}
+#input-login{
+	font-size: 12pt;
+	height: 35px;
+}
+#link-cadastro-index{
+	text-decoration: none;
+	color: #801808;
+}
+#barra-topo{
+		background-color: #f8f8f8;
+		color: #aa200b;
+}
+#link-barra-topo2{
+background-color: #f8f8f8;
+		color: #aa200b;
+}
+#link-barra-topo3{
+background-color: #aa200b;
+		color: #ffffff;	
+}
+#link-barra-topo3 a:hover{
+    background-color: #791b0d;
+}
+#logo-pagina-menu{
+	color: #ffffff;
+	font-size: 15pt;
+}
+#barra-menu{
+	background-color: #aa200b;
+	color: #ffffff;
+}
+#link-menu{
+	background-color: #aa200b;
+	color: #ffffff;
+	font-size: 12pt;
+}
+
+#link-menu a:hover{
+    background-color: #791b0d;
+}
+#bem-vindo{
+	font-size: 25pt;
+}
+#barra-formulario-e-tabela{
+	background-color: #aa200b;
+	color: #ffffff;
+	font-size: 12pt;
+}
+#btn-tabela{
+	text-align: right;
+}
+#btn-modal-tabela{
+	font-size: 12pt;
+}
+#texto-modal{
+	text-align: center;
+}
+#btn-modal-delete{
+	font-size: 12pt;
+	width: 30%;
+}
+#barra-modal{
+	background-color: #aa200b;
+	color: #ffffff;	
+}
+#modal-produto-caixa{
+	width: 80%;
+}
+#perfil-usuario{
+	font-size: 12pt;
+}
+#pdv{
+	font-size: 25pt;
+}
+#icon-caixa{
+	font-size: 40pt;
+}
+#quantia{
+	width: 20%;
+}
+#total-barra{
+	background-color: #d4edda;
+	border-radius: 5px;
+}
+#total{
+	font-size: 20pt;
+	color: #00608f;
+}
+#total-label{
+	font-size: 20pt;
+	color: #00608f;
+}
+#btn-fim-venda{
+	width: 100%;
+	font-size: 12pt;
+}
+#modal-fim-venda{
+	margin-top: 10%;
+}
+#total-detalhe{
+	font-size: 16pt;
+}
+#btn-detalhe{
+	font-size: 12pt;
+	width: 100px;
+}
+
+#grafico-vendas{
+	width: 100%;
+    margin: 20px auto;
+}
+.grafico-vendas{
+	margin-top: -80%;
+}
